@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="KsiegaPodatkowa.Application/KsiegaPodatkowa.Application.csproj" />
+  <Project Path="KsiegaPodatkowa.Domain/KsiegaPodatkowa.Domain.csproj" />
+  <Project Path="KsiegaPodatkowa.Infrastructure/KsiegaPodatkowa.Infrastructure.csproj" />
+  <Project Path="KsiegaPodatkowa.WPF/KsiegaPodatkowa.WPF.csproj" />
+</Solution>
