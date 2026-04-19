@@ -7,8 +7,14 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Folder Include="Contracts\" />
-    <Folder Include="Services\" />
+    <ProjectReference Include="..\KsiegaPodatkowa.Domain\KsiegaPodatkowa.Domain.csproj" />
+    <ProjectReference Include="..\KsiegaPodatkowa.Infrastructure\KsiegaPodatkowa.Infrastructure.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="CommonTypesLibrary">
+      <HintPath>..\..\CommonTypesLibrary\CommonTypesLibrary\bin\Debug\net6.0\CommonTypesLibrary.dll</HintPath>
+    </Reference>
   </ItemGroup>
 
 </Project>
